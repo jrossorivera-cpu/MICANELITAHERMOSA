@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#18101d" />
+  <title>Para Canelita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="background" aria-hidden="true"></div>
+  <div id="petalos" aria-hidden="true"></div>
+  <div id="corazones" aria-hidden="true"></div>
+  <main id="app">
+    <section id="intro" class="scene active">
+      <div class="contenido">
+        <p class="mini">Para Camila Rojas, mi Canelita ♡</p>
+        <h1>Hay preguntas...</h1>
+        <p class="texto">que simplemente no merecen enviarse por WhatsApp.</p>
+        <button id="btnComenzar">Abrir <span>→</span></button>
+      </div>
+    </section>
+
+    <section id="desk" class="scene">
+      <div class="mesa">
+        <div class="luz"></div><div class="vela">🕯️</div>
+        <div class="lirio izquierdo">⚜</div><div class="lirio derecho">⚜</div>
+        <button id="sobre" aria-label="Abrir el sobre" aria-expanded="false">
+          <span class="tapa"></span><span class="cuerpo"></span><span class="cartaMini">Para mi Canelita<br /><i>♡</i></span><span class="sello">✦</span>
+        </button>
+        <button id="sacarCarta" class="sacar-carta" disabled>Saca la carta <span>↑</span></button>
+        <p class="toca" id="instruccionSobre">Toca el sobre</p>
+      </div>
+    </section>
+
+    <section id="carta" class="scene">
+      <article class="papel">
+        <p class="mini">Una carta para ti</p><h2>Mi Canelita...</h2>
+        <p>Hoy no quería regalarte flores.</p><p>No quería regalarte un detalle cualquiera.</p>
+        <p>Quería regalarte unos minutos. Un pequeño lugar donde cada clic te recordara lo mucho que significas para mí.</p>
+        <p>Porque algunas personas llegan a la vida… y otras terminan convirtiéndose en hogar.</p>
+        <p>Tú hiciste eso conmigo.</p><p class="firma">Con todo mi amor. ♡</p>
+        <button id="continuarCarta">Continuar <span>→</span></button>
+      </article>
+    </section>
+
+    <section id="chatScene" class="scene">
+      <div class="iphone"><div class="notch"></div>
+        <header class="header"><div class="avatar">❤️‍🔥</div><div><h3>Mi novia hermosa ❤️‍🔥</h3><p>en línea</p></div></header>
+        <div id="chatContainer" aria-live="polite"></div>
+        <div id="typing"><div class="typingBubble"><span></span><span></span><span></span></div><p>escribiendo…</p></div>
+      </div>
+    </section>
+
+    <section id="proposal" class="scene">
+      <div class="proposalBox"><p class="mini">Después de todo esto…</p><h1 id="pregunta">¿Quieres ser mi novia?</h1>
+        <p class="sub">No es una pregunta impulsiva. Es una decisión que quiero tomar contigo.</p>
+        <div class="botones"><button id="btnSi">♡ Sí</button><button id="btnNo">No 🤭</button></div>
+        <p id="respuestaNo" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="final" class="scene">
+      <div class="finalBox"><h1>Gracias…</h1><p id="mensajeFinal">Gracias por regalarme este sí.</p>
+        <p class="promesa oculto" id="promesa">Prometo cuidar este “sí” todos los días.<br /><br />Prometo seguir eligiéndote incluso cuando el camino sea difícil.<br /><br />Prometo darte tranquilidad antes que dudas.<br /><br />Y, sobre todo, prometo nunca dejar de demostrarte cuánto te amo. ♡</p>
+        <button id="btnUltimo" class="oculto">Una última cosa…</button>
+      </div>
+    </section>
+
+    <section id="teAmo" class="scene"><div class="love"><h1>Te amo.</h1><h2>Muchísimo.</h2><p>Y espero que este sea apenas el comienzo de la historia más bonita de nuestras vidas.</p><div class="infinito">∞</div></div></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
